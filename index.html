@@ -1,0 +1,287 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#0f172a"><title>SK BRICKS ERP — Materials & Dispatch</title>
+<style>
+:root{--navy:#0f172a;--navy2:#1e293b;--amber:#f59e0b;--bg:#f1f5f9;--muted:#64748b;--line:#e2e8f0;--green:#059669;--red:#e11d48}*{box-sizing:border-box}body{margin:0;font:14px Inter,system-ui,Arial;background:var(--bg);color:#0f172a}button,input,select,textarea{font:inherit}button{cursor:pointer;border:0;border-radius:9px;padding:9px 13px;background:var(--navy);color:white;font-weight:650}button.secondary{background:#e2e8f0;color:#0f172a}button.amber{background:var(--amber);color:#111827}button.danger{background:#be123c}.app{display:grid;grid-template-columns:245px 1fr;min-height:100vh}.side{background:var(--navy);color:#cbd5e1;padding:18px 12px;display:flex;flex-direction:column;gap:8px}.brand{display:flex;gap:10px;align-items:center;padding:8px 7px 18px;border-bottom:1px solid #334155;margin-bottom:8px}.brandmark{background:var(--amber);color:#111827;font-weight:900;padding:12px;border-radius:12px;font-size:18px}.brand b{color:white;letter-spacing:.5px}.nav{display:block;width:100%;text-align:left;background:transparent;color:#cbd5e1;margin:2px 0}.nav.active,.nav:hover{background:#263449;color:#fbbf24}.sidefoot{margin-top:auto;border-top:1px solid #334155;padding:12px 6px;color:#94a3b8;font-size:12px}.main{min-width:0}.top{background:white;border-bottom:1px solid var(--line);padding:13px 22px;display:flex;align-items:center;justify-content:space-between;gap:12px;position:sticky;top:0;z-index:5}.top h2{margin:0;font-size:19px}.top small{color:var(--muted)}.actions{display:flex;gap:8px;align-items:center;flex-wrap:wrap}.content{padding:22px;max-width:1500px;margin:auto}.grid{display:grid;gap:14px}.g4{grid-template-columns:repeat(4,minmax(0,1fr))}.g3{grid-template-columns:repeat(3,minmax(0,1fr))}.g2{grid-template-columns:repeat(2,minmax(0,1fr))}.card{background:white;border:1px solid var(--line);border-radius:15px;padding:17px;box-shadow:0 1px 2px #0f172a08}.card h3{font-size:15px;margin:0 0 14px}.kpi small{color:var(--muted);font-weight:650}.kpi strong{display:block;font-size:24px;margin-top:8px}.muted{color:var(--muted)}.positive{color:var(--green)}.negative{color:var(--red)}.formgrid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:11px}.field{display:flex;flex-direction:column;gap:5px}.field label{font-size:12px;color:#475569;font-weight:700}.field input,.field select,.field textarea,input,select,textarea{border:1px solid #cbd5e1;border-radius:9px;padding:9px;background:white;min-width:0}.field textarea{min-height:70px}.wide{grid-column:span 2}.full{grid-column:1/-1}.tablewrap{overflow:auto}table{width:100%;border-collapse:collapse;white-space:nowrap}th,td{padding:10px 9px;border-bottom:1px solid #edf0f4;text-align:left;font-size:13px}th{font-size:11px;text-transform:uppercase;letter-spacing:.4px;color:#64748b;background:#f8fafc}td.num,th.num{text-align:right}.pill{display:inline-block;padding:4px 8px;border-radius:99px;background:#f1f5f9;font-size:11px;font-weight:700}.row{display:flex;gap:8px;align-items:center;flex-wrap:wrap}.between{display:flex;justify-content:space-between;align-items:center;gap:10px}.hidden{display:none!important}.section{display:none}.section.active{display:block}.toolbar{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-bottom:12px}.toolbar input{max-width:260px}.notice{padding:11px 13px;background:#fffbeb;border:1px solid #fde68a;border-radius:10px;color:#92400e;font-size:12px;margin-bottom:14px}.status{font-size:11px;color:var(--muted)}.modal{position:fixed;inset:0;background:#0f172a99;display:flex;align-items:center;justify-content:center;padding:15px;z-index:20}.modalbox{background:white;border-radius:15px;padding:20px;width:min(560px,100%);max-height:90vh;overflow:auto}.toast{position:fixed;right:15px;bottom:15px;background:#0f172a;color:white;padding:12px 16px;border-radius:10px;z-index:40;box-shadow:0 5px 20px #0003}.empty{text-align:center;padding:25px;color:#94a3b8}.right{text-align:right}.small{font-size:12px}.tabs{display:flex;gap:6px;flex-wrap:wrap}.tabs button{background:#e2e8f0;color:#334155}.tabs button.active{background:#0f172a;color:white}.mobilebar{display:none}.dangertext{color:#be123c}
+@media(max-width:950px){.app{grid-template-columns:1fr}.side{display:none}.mobilebar{display:flex;overflow:auto;background:#0f172a;padding:7px;gap:4px;position:sticky;top:58px;z-index:4}.mobilebar button{white-space:nowrap;background:transparent;font-size:12px;padding:8px}.mobilebar button.active{background:#334155;color:#fbbf24}.content{padding:13px}.g4{grid-template-columns:repeat(2,minmax(0,1fr))}.formgrid{grid-template-columns:repeat(2,minmax(0,1fr))}.top{padding:11px 13px}.top h2{font-size:16px}}
+@media(max-width:560px){.g3,.g2{grid-template-columns:1fr}.formgrid{grid-template-columns:1fr}.wide{grid-column:auto}.top .hide-sm{display:none}.kpi strong{font-size:20px}.content{padding:10px}.card{padding:13px}}
+@media print{body{background:white}.side,.top,.mobilebar,.no-print,button{display:none!important}.app{display:block}.content{padding:0;max-width:none}.card{box-shadow:none;border:0}.section{display:none!important}.section.active{display:block!important}#printTarget{display:block!important}}
+</style>
+</head>
+<body>
+<div class="app">
+<aside class="side no-print">
+ <div class="brand"><div class="brandmark">SK</div><div><b>SK BRICKS</b><div class="small" style="color:#fbbf24">Bricks • M-Sand • P-Sand • Aggregates • ERP</div></div></div>
+ <nav id="sideNav"></nav>
+ <div class="sidefoot"><div>● Local-first storage</div><div id="sideSync">Cloud not connected</div><div id="sideRole">Role: Admin</div></div>
+</aside>
+<div class="main">
+<header class="top no-print"><div><h2 id="pageTitle">Dashboard</h2><small id="today"></small></div><div class="actions"><select id="role" aria-label="User role"><option>Admin</option><option>Staff</option><option>Viewer</option></select><button class="secondary hide-sm" onclick="exportBackup()">Backup</button><button class="amber" onclick="go('sales')">＋ New Bill</button></div></header>
+<nav class="mobilebar no-print" id="mobileNav"></nav>
+<main class="content">
+<div class="notice no-print">Material catalogue includes 6 inch and 8 inch Fly Ash Bricks, M-Sand, P-Sand, White P-Sand, and 40mm / 30mm / 20mm aggregates. Offline-first mode is active. Records save on this device automatically. To share data between devices, configure Firebase in <b>Masters & Backup → Cloud Sync</b>. Keep regular JSON backups.</div>
+
+<section id="dashboard" class="section active">
+ <div class="grid g4" id="dashKpis"></div>
+ <div class="grid g2" style="margin-top:14px">
+  <div class="card"><h3>Collections summary</h3><div id="collectionSummary"></div></div>
+  <div class="card"><h3>Business snapshot</h3><div id="businessSummary"></div></div>
+ </div>
+ <div class="grid g2" style="margin-top:14px">
+  <div class="card"><h3>Stock position</h3><div class="tablewrap" id="stockMini"></div></div>
+  <div class="card"><h3>Recent bills</h3><div class="tablewrap" id="recentBills"></div></div>
+ </div>
+</section>
+
+<section id="sales" class="section">
+ <div class="card"><h3>Create bill & dispatch</h3>
+ <form id="saleForm" class="formgrid">
+  <div class="field"><label>Bill date *</label><input name="date" type="date" required></div>
+  <div class="field"><label>Customer name *</label><input name="customer" required placeholder="Customer / company"></div>
+  <div class="field"><label>Customer phone</label><input name="phone" inputmode="tel"></div>
+  <div class="field"><label>Customer address / delivery location</label><input name="customerAddress" placeholder="Village / site / address"></div>
+  <div class="field"><label>Customer GSTIN (optional)</label><input name="customerGstin"></div>
+  <div class="field"><label>Material *</label><select name="material" id="saleMaterial" required></select></div>
+  <div class="field"><label>Quantity *</label><input name="qty" type="number" min=".01" step=".01" required></div>
+  <div class="field"><label>Rate (₹ per unit) *</label><input name="rate" type="number" min="0" step=".01" required></div>
+  <div class="field"><label>Vehicle number</label><input name="vehicle" list="vehicleOptions" placeholder="TN 00 AB 1234"></div>
+  <div class="field"><label>Vehicle type</label><select name="vehicleType"><option>Pickup</option><option>Mini truck</option><option>Tipper</option><option>Lorry</option><option>Trailer</option><option>Tractor</option><option>Other</option></select></div>
+  <div class="field"><label>Driver name</label><input name="driver" placeholder="Driver full name"></div>
+  <div class="field"><label>Driver phone</label><input name="driverPhone" inputmode="tel"></div>
+  <div class="field"><label>Driver licence number</label><input name="driverLicence"></div>
+  <div class="field"><label>Dispatch / trip date</label><input name="dispatchDate" type="date"></div>
+  <div class="field"><label>Destination / delivery site</label><input name="destination"></div>
+  <div class="field"><label>Transport / loading charge (₹)</label><input name="transportCharge" type="number" min="0" step=".01" value="0"></div>
+  <datalist id="vehicleOptions"></datalist>
+  <div class="field"><label>Payment mode</label><select name="mode"><option>Credit</option><option>Cash</option><option>UPI</option><option>Bank</option></select></div>
+  <div class="field"><label>Amount received (₹)</label><input name="paid" type="number" min="0" step=".01" value="0"></div>
+  <div class="field"><label>GST % (if applicable)</label><input name="gst" type="number" min="0" step=".01" value="0"></div>
+  <div class="field"><label>Notes</label><input name="notes"></div>
+  <div class="full row"><button class="amber" type="submit">Save bill & dispatch</button><span class="status">Stock will be reduced by the dispatched quantity.</span></div>
+ </form></div>
+ <div class="card" style="margin-top:14px"><div class="between"><h3>Sales register</h3><input id="salesSearch" placeholder="Search bill / customer"></div><div class="tablewrap" id="salesTable"></div></div>
+</section>
+
+
+<section id="production" class="section">
+ <div class="card"><h3>Daily brick production entry</h3>
+ <form id="productionForm" class="formgrid">
+  <div class="field"><label>Production date *</label><input name="date" type="date" required></div>
+  <div class="field"><label>Shift</label><select name="shift"><option>Day</option><option>Night</option><option>General</option></select></div>
+  <div class="field"><label>Machine / line</label><input name="machine" placeholder="Machine 1"></div>
+  <div class="field"><label>Brick type *</label><select name="product" id="productionProduct" required></select></div>
+  <div class="field"><label>Good bricks produced *</label><input name="goodQty" type="number" min="0" step="1" required></div>
+  <div class="field"><label>Rejected / broken bricks</label><input name="rejectQty" type="number" min="0" step="1" value="0"></div>
+  <div class="field"><label>Raw material consumed *</label><select name="rawMaterial" id="productionRaw" required></select></div>
+  <div class="field"><label>Raw material quantity *</label><input name="rawQty" type="number" min="0.01" step=".01" required></div>
+  <div class="field"><label>Raw material unit cost (₹)</label><input name="rawRate" type="number" min="0" step=".01" value="0"></div>
+  <div class="field"><label>Labour cost (₹)</label><input name="labourCost" type="number" min="0" step=".01" value="0"></div>
+  <div class="field"><label>Power / other cost (₹)</label><input name="otherCost" type="number" min="0" step=".01" value="0"></div>
+  <div class="field"><label>Notes</label><input name="notes" placeholder="Batch / supervisor notes"></div>
+  <div class="full row"><button class="amber" type="submit">Save production & update finished stock</button><span class="status">Good bricks are added to finished stock; raw material is deducted. Rejected bricks are recorded separately.</span></div>
+ </form></div>
+ <div class="grid g3" style="margin-top:14px" id="productionKpis"></div>
+ <div class="card" style="margin-top:14px"><h3>Production register</h3><div class="tablewrap" id="productionTable"></div></div>
+</section>
+
+<section id="stock" class="section">
+ <div class="card"><h3>Add / adjust stock</h3><form id="stockForm" class="formgrid">
+ <div class="field"><label>Material name *</label><input name="name" required placeholder="e.g. White P-Sand / 20mm Aggregate"></div>
+ <div class="field"><label>Material group</label><select name="category"><option>Bricks</option><option>M-Sand</option><option>P-Sand</option><option>White P-Sand</option><option>Aggregate</option><option>Raw Material</option><option>Other</option></select></div>
+ <div class="field"><label>Size / grade</label><input name="size" placeholder="e.g. 40mm, 30mm, 20mm, 6 inch"></div>
+ <div class="field"><label>Unit *</label><select name="unit"><option>Nos</option><option>Load</option><option>Bag</option><option>Kg</option><option>Ton</option><option>Cft</option><option>Litre</option></select></div>
+ <div class="field"><label>Opening / adjustment quantity</label><input name="qty" type="number" step=".01" value="0"></div>
+ <div class="field"><label>Sale rate (₹ / unit)</label><input name="rate" type="number" step=".01" min="0" value="0"></div>
+ <div class="field"><label>Low-stock alert level</label><input name="low" type="number" step=".01" min="0" value="0"></div>
+ <div class="field"><label>Action</label><select name="action"><option value="new">Create material</option><option value="in">Add inward stock</option><option value="adjust">Set closing stock</option></select></div>
+ <div class="full"><button class="amber">Save stock</button></div></form></div>
+ <div class="card" style="margin-top:14px"><h3>Stock ledger</h3><div class="tablewrap" id="stockTable"></div></div>
+</section>
+
+<section id="dispatch" class="section">
+ <div class="card"><h3>Vehicle dispatch register</h3><p class="muted small">Review customer, material, vehicle and driver information captured on bills.</p><div class="tablewrap" id="dispatchTable"></div></div>
+</section>
+<section id="purchases" class="section">
+ <div class="card"><h3>Record purchase / supplier bill</h3><form id="purchaseForm" class="formgrid">
+ <div class="field"><label>Date *</label><input name="date" type="date" required></div><div class="field"><label>Supplier *</label><input name="supplier" required></div>
+ <div class="field"><label>Material *</label><select name="material" id="purchaseMaterial" required></select></div><div class="field"><label>Quantity *</label><input name="qty" type="number" min=".01" step=".01" required></div>
+ <div class="field"><label>Rate (₹ / unit)</label><input name="rate" type="number" min="0" step=".01" required></div><div class="field"><label>Paid (₹)</label><input name="paid" type="number" min="0" step=".01" value="0"></div>
+ <div class="field"><label>Payment mode</label><select name="mode"><option>Credit</option><option>Cash</option><option>UPI</option><option>Bank</option></select></div><div class="field"><label>Reference / notes</label><input name="notes"></div>
+ <div class="full"><button class="amber">Save purchase</button></div></form></div>
+ <div class="card" style="margin-top:14px"><h3>Purchase register</h3><div class="tablewrap" id="purchaseTable"></div></div>
+</section>
+
+<section id="expenses" class="section">
+ <div class="card"><h3>Record expense / vehicle cost</h3><form id="expenseForm" class="formgrid">
+ <div class="field"><label>Date *</label><input name="date" type="date" required></div><div class="field"><label>Category *</label><select name="category"><option>Fuel</option><option>Vehicle maintenance</option><option>Salary / wages</option><option>Electricity</option><option>Rent</option><option>Loading / unloading</option><option>Repairs</option><option>Other</option></select></div>
+ <div class="field"><label>Amount (₹) *</label><input name="amount" type="number" min=".01" step=".01" required></div><div class="field"><label>Vehicle / person</label><input name="party"></div>
+ <div class="field wide"><label>Description</label><input name="description"></div><div class="full"><button class="amber">Save expense</button></div></form></div>
+ <div class="card" style="margin-top:14px"><h3>Expense register</h3><div class="tablewrap" id="expenseTable"></div></div>
+</section>
+
+<section id="collections" class="section">
+ <div class="card"><h3>Receive customer payment</h3><form id="collectionForm" class="formgrid">
+ <div class="field"><label>Date *</label><input name="date" type="date" required></div><div class="field"><label>Customer *</label><input name="customer" required></div>
+ <div class="field"><label>Amount (₹) *</label><input name="amount" type="number" min=".01" step=".01" required></div><div class="field"><label>Mode</label><select name="mode"><option>Cash</option><option>UPI</option><option>Bank</option><option>Cheque</option></select></div>
+ <div class="field"><label>Bill number (optional)</label><input name="billNo"></div><div class="field"><label>Reference / notes</label><input name="notes"></div><div class="full"><button class="amber">Save collection</button></div></form></div>
+ <div class="card" style="margin-top:14px"><h3>Customer balances & receipts</h3><div class="tablewrap" id="collectionTable"></div></div>
+</section>
+
+<section id="reports" class="section">
+ <div class="card"><div class="between"><h3>Reports & daily closing</h3><div class="row"><input type="date" id="reportFrom"><input type="date" id="reportTo"><button onclick="renderReports()">Apply</button><button class="secondary" onclick="window.print()">Print</button></div></div><div id="reportOutput"></div></div>
+ <div class="card" style="margin-top:14px"><h3>Daily closing</h3><div id="closingOutput"></div><button onclick="window.print()">Print closing</button></div>
+</section>
+
+<section id="masters" class="section">
+ <div class="card"><h3>Business profile</h3><form id="profileForm" class="formgrid">
+ <div class="field"><label>Business name</label><input name="name"></div><div class="field"><label>Phone</label><input name="phone"></div><div class="field"><label>Address</label><input name="address"></div><div class="field"><label>GSTIN (optional)</label><input name="gstin"></div><div class="full"><button class="amber">Save profile</button></div></form></div>
+ <div class="card" style="margin-top:14px"><h3>Cloud Sync setup (Firebase / Firestore)</h3>
+ <div class="notice">Cloud sync is optional. Create a Firebase project, enable Email/Password Authentication and Cloud Firestore, then enter the web app config and a shared company ID below. All devices must use the same company ID and authorized accounts. Local data remains available offline.</div>
+ <form id="cloudForm" class="formgrid">
+ <div class="field"><label>Firebase API key</label><input name="apiKey"></div><div class="field"><label>Auth domain</label><input name="authDomain" placeholder="your-project.firebaseapp.com"></div><div class="field"><label>Project ID</label><input name="projectId"></div><div class="field"><label>App ID</label><input name="appId"></div>
+ <div class="field"><label>Company ID (same on all devices)</label><input name="companyId" placeholder="sk-bricks-main"></div><div class="field"><label>Login email</label><input name="email" type="email"></div><div class="field"><label>Password</label><input name="password" type="password"></div>
+ <div class="full row"><button type="button" class="amber" onclick="saveCloudConfig()">Save config</button><button type="button" onclick="cloudLogin()">Sign in & sync</button><button type="button" class="secondary" onclick="cloudLogout()">Sign out</button><span id="cloudStatus" class="status">Not connected</span></div>
+ </form>
+ <details style="margin-top:12px"><summary>Firestore security rules (membership-controlled)</summary><p class="small muted">Create a document at <code>companies/COMPANY_ID/members/USER_UID</code> for each permitted Firebase Auth user (set any field, e.g. role: "admin"). Replace COMPANY_ID with the exact company ID. Publish rules:</p><pre style="white-space:pre-wrap;background:#f1f5f9;padding:12px;border-radius:8px;font-size:11px">rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    function isMember(companyId) {
+      return request.auth != null &&
+        exists(/databases/$(database)/documents/companies/$(companyId)/members/$(request.auth.uid));
+    }
+    match /companies/{companyId}/members/{uid} {
+      allow read: if request.auth != null && request.auth.uid == uid;
+      allow write: if false;
+    }
+    match /companies/{companyId}/state/main {
+      allow read, write: if isMember(companyId);
+    }
+  }
+}</pre><p class="small muted">Add member documents from the Firebase Console after each user signs in once. Never publish permissive test rules.</p></details></div>
+ <div class="card" style="margin-top:14px"><h3>Backup & restore</h3><div class="row"><button onclick="exportBackup()">Download JSON backup</button><label class="secondary" style="padding:9px 13px;border-radius:9px;cursor:pointer">Restore JSON <input type="file" accept="application/json" id="restoreFile" hidden></label><button class="danger" onclick="clearData()">Clear all local data</button></div><p class="status">Backups contain business records and profile information. Store them securely.</p></div>
+ <div class="card" style="margin-top:14px"><h3>Manage materials & vehicles</h3><div class="formgrid"><div class="field"><label>New vehicle number</label><input id="newVehicle"></div><div class="field" style="align-self:end"><button onclick="addVehicle()">Add vehicle</button></div></div><div id="vehicleList" class="row" style="margin-top:12px"></div></div>
+</section>
+
+<section id="printTarget" class="hidden"></section>
+</main></div></div>
+<div id="toast" class="toast hidden"></div>
+<div id="invoiceModal" class="modal hidden"><div class="modalbox"><div class="between"><h3>Invoice preview</h3><button class="secondary" onclick="closeInvoice()">✕</button></div><div id="invoiceBody"></div><div class="row no-print" style="margin-top:15px"><button onclick="printInvoice()">Print invoice</button><button class="secondary" onclick="shareInvoice()">Share WhatsApp</button></div></div></div>
+<script type="module">
+import { initializeApp } from "https://www.gstatic.com/firebasejs/10.14.1/firebase-app.js";
+import { getAuth, signInWithEmailAndPassword, signOut, onAuthStateChanged } from "https://www.gstatic.com/firebasejs/10.14.1/firebase-auth.js";
+import { getFirestore, doc, getDoc, setDoc, onSnapshot } from "https://www.gstatic.com/firebasejs/10.14.1/firebase-firestore.js";
+
+const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
+const today=new Date().toISOString().slice(0,10), money=n=>'₹'+(Number(n)||0).toLocaleString('en-IN',{minimumFractionDigits:2,maximumFractionDigits:2}), num=n=>Number(n)||0, id=()=>Date.now().toString(36)+Math.random().toString(36).slice(2,7);
+const nav=[['dashboard','Dashboard'],['sales','Billing & Dispatch'],['production','Production'],['stock','Stock & Materials'],['purchases','Purchases & Suppliers'],['dispatch','Dispatch Register'],['expenses','Expenses & Vehicles'],['collections','Collections & Customers'],['reports','Reports & Daily Closing'],['masters','Masters & Backup']];
+let db=load(),role=localStorage.getItem('sk_role')||'Admin',auth=null,firestore=null,cloudApp=null,unsub=null,cloudBusy=false,lastCloudWrite=0;
+function blank(){return {profile:{name:'SK BRICKS',phone:'',address:'',gstin:''},materials:[],vehicles:[],sales:[],production:[],purchases:[],expenses:[],collections:[],updatedAt:0};}
+function load(){try{const x={...blank(),...JSON.parse(localStorage.getItem('sk_bricks_db')||'{}')};if(!Array.isArray(x.production))x.production=[];return x}catch{return blank()}}
+function save(){db.updatedAt=Date.now();localStorage.setItem('sk_bricks_db',JSON.stringify(db));renderAll();queueCloudSave()}
+function toast(t){$('#toast').textContent=t;$('#toast').classList.remove('hidden');setTimeout(()=>$('#toast').classList.add('hidden'),2600)}
+function esc(s){return String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+function formObj(f){return Object.fromEntries(new FormData(f).entries())}
+function resetForm(f){f.reset();const d=f.querySelector('[name=date]');if(d)d.value=today}
+function go(tab){$$('.section').forEach(x=>x.classList.toggle('active',x.id===tab));$$('.nav').forEach(x=>x.classList.toggle('active',x.dataset.tab===tab));$$('.mnav').forEach(x=>x.classList.toggle('active',x.dataset.tab===tab));$('#pageTitle').textContent=nav.find(x=>x[0]===tab)?.[1]||tab;window.scrollTo(0,0)}
+function initNav(){const html=nav.map(([k,v])=>`<button class="nav" data-tab="${k}">${v}</button>`).join('');$('#sideNav').innerHTML=html;$('#mobileNav').innerHTML=nav.map(([k,v])=>`<button class="mnav" data-tab="${k}">${v}</button>`).join('');$$('[data-tab]').forEach(b=>b.addEventListener('click',()=>go(b.dataset.tab)));go('dashboard')}
+function canWrite(){return role!=='Viewer'}function canDelete(){return role==='Admin'}
+function applyRole(){role=$('#role').value;localStorage.setItem('sk_role',role);$('#sideRole').textContent='Role: '+role;$$('form button[type=submit]').forEach(b=>b.disabled=!canWrite());$$('.danger').forEach(b=>b.disabled=!canDelete());toast(role+' mode')}
+function stockFor(m){return num(m.opening)+num(m.inward)-num(m.outward)-num(m.damage)}
+function updateSelects(){const opts=db.materials.map(m=>`<option value="${esc(m.id)}">${esc(m.name)} (${esc(m.unit)})</option>`).join('');$('#saleMaterial').innerHTML=opts;$('#purchaseMaterial').innerHTML=opts}
+function table(headers,rows){return `<table><thead><tr>${headers.map(h=>`<th>${h}</th>`).join('')}</tr></thead><tbody>${rows||'<tr><td colspan="10" class="empty">No records yet</td></tr>'}</tbody></table>`}
+function renderDashboard(){const sales=db.sales.reduce((s,x)=>s+x.total,0),paid=db.sales.reduce((s,x)=>s+x.paid,0)+db.collections.reduce((s,x)=>s+x.amount,0),purchase=db.purchases.reduce((s,x)=>s+x.total,0),expense=db.expenses.reduce((s,x)=>s+x.amount,0),due=db.sales.reduce((s,x)=>s+x.total-x.paid,0)-db.collections.reduce((s,x)=>s+x.amount,0);
+$('#dashKpis').innerHTML=[['Total sales',money(sales)],['Received',money(paid)],['Customer balance',money(Math.max(0,due))],['Expenses',money(expense)]].map(x=>`<div class="card kpi"><small>${x[0]}</small><strong>${x[1]}</strong></div>`).join('');
+$('#collectionSummary').innerHTML=`<p class="between"><span>Bill payments</span><b>${money(db.sales.reduce((s,x)=>s+x.paid,0))}</b></p><p class="between"><span>Other receipts</span><b>${money(db.collections.reduce((s,x)=>s+x.amount,0))}</b></p><p class="between"><span>Purchase payments</span><b>${money(db.purchases.reduce((s,x)=>s+x.paid,0))}</b></p>`;
+$('#businessSummary').innerHTML=`<p class="between"><span>Sales value</span><b>${money(sales)}</b></p><p class="between"><span>Purchase value</span><b>${money(purchase)}</b></p><p class="between"><span>Operating expenses</span><b>${money(expense)}</b></p><p class="between"><span>Gross cash movement*</span><b>${money(paid-expense-db.purchases.reduce((s,x)=>s+x.paid,0))}</b></p><small class="muted">*Cash movement estimate, not audited profit.</small>`;
+$('#stockMini').innerHTML=table(['Material','Unit','Available'],db.materials.map(m=>`<tr><td>${esc(m.name)}</td><td>${esc(m.unit)}</td><td class="num">${stockFor(m).toLocaleString('en-IN')}</td></tr>`).join(''));
+$('#recentBills').innerHTML=table(['Bill','Customer','Date','Total'],db.sales.slice(-6).reverse().map(s=>`<tr><td>${esc(s.billNo)}</td><td>${esc(s.customer)}</td><td>${s.date}</td><td class="num">${money(s.total)}</td></tr>`).join(''))}
+function renderStock(){updateSelects();$('#stockTable').innerHTML=table(['Material','Group','Size','Unit','Opening','Inward','Outward','Damage','Closing','Alert'],db.materials.map(m=>`<tr><td>${esc(m.name)}</td><td>${esc(m.category||"Other")}</td><td>${esc(m.size||"-")}</td><td>${esc(m.unit)}</td><td class="num">${num(m.opening)}</td><td class="num">${num(m.inward)}</td><td class="num">${num(m.outward)}</td><td class="num">${num(m.damage)}</td><td class="num"><b>${stockFor(m)}</b></td><td>${stockFor(m)<=num(m.low)?'<span class="pill dangertext">Low</span>':'OK'}</td></tr>`).join(''))}
+function renderSales(){const q=($('#salesSearch')?.value||'').toLowerCase();$('#salesTable').innerHTML=table(['Bill','Date','Customer','Material','Qty','Total','Paid','Due','Action'],db.sales.filter(s=>(s.customer+s.billNo+s.vehicle+s.driver).toLowerCase().includes(q)).slice().reverse().map(s=>`<tr><td>${esc(s.billNo)}</td><td>${s.date}</td><td>${esc(s.customer)}</td><td>${esc(s.materialName)}</td><td class="num">${s.qty} ${esc(s.unit)}</td><td class="num">${money(s.total)}</td><td class="num">${money(s.paid)}</td><td class="num">${money(s.total-s.paid)}</td><td><button class="secondary" onclick="showInvoice('${s.id}')">View</button> <button class="secondary" onclick="deleteRecord('sales','${s.id}')">Delete</button></td></tr>`).join(''))}
+function renderDispatch(){const rows=db.sales.slice().reverse().map(s=>`<tr><td>${esc(s.billNo)}</td><td>${esc(s.dispatchDate||s.date)}</td><td>${esc(s.customer)}<br>${esc(s.phone||'-')}<br>${esc(s.customerAddress||'')}</td><td>${esc(s.materialName)}<br>${num(s.qty)} ${esc(s.unit)}</td><td>${esc(s.vehicle||'-')}<br>${esc(s.vehicleType||'')}</td><td>${esc(s.driver||'-')}<br>${esc(s.driverPhone||'')}<br><small>${esc(s.driverLicence||'')}</small></td><td>${esc(s.destination||s.customerAddress||'-')}</td><td class="num">${money(s.transportCharge||0)}</td><td>${esc(s.notes||'')}</td></tr>`).join('');$('#dispatchTable').innerHTML=table(['Bill','Dispatch date','Customer details','Material / qty','Vehicle','Driver details','Destination','Freight','Notes'],rows)}
+function renderPurchases(){$('#purchaseTable').innerHTML=table(['Date','Supplier','Material','Qty','Total','Paid','Due','Action'],db.purchases.slice().reverse().map(x=>`<tr><td>${x.date}</td><td>${esc(x.supplier)}</td><td>${esc(x.materialName)}</td><td>${x.qty} ${esc(x.unit)}</td><td>${money(x.total)}</td><td>${money(x.paid)}</td><td>${money(x.total-x.paid)}</td><td><button class="secondary" onclick="deleteRecord('purchases','${x.id}')">Delete</button></td></tr>`).join(''))}
+
+function renderProduction(){
+ const rows=db.production||[];
+ const good=rows.reduce((a,x)=>a+num(x.goodQty),0),reject=rows.reduce((a,x)=>a+num(x.rejectQty),0);
+ const cost=rows.reduce((a,x)=>a+num(x.totalCost),0);
+ $('#productionKpis').innerHTML=[['Good bricks produced',good.toLocaleString('en-IN')],['Rejected bricks',reject.toLocaleString('en-IN')],['Recorded production cost',money(cost)]].map(x=>`<div class="card kpi"><small>${x[0]}</small><strong>${x[1]}</strong></div>`).join('');
+ $('#productionTable').innerHTML=table(['Date','Shift','Machine','Brick type','Good','Rejected','Raw material','Raw qty','Total cost','Cost / good brick','Action'],rows.slice().reverse().map(x=>`<tr><td>${x.date}</td><td>${esc(x.shift)}</td><td>${esc(x.machine||'-')}</td><td>${esc(x.productName)}</td><td class="num">${num(x.goodQty).toLocaleString('en-IN')}</td><td class="num">${num(x.rejectQty).toLocaleString('en-IN')}</td><td>${esc(x.rawName)}</td><td class="num">${x.rawQty} ${esc(x.rawUnit)}</td><td class="num">${money(x.totalCost)}</td><td class="num">${money(x.goodQty?x.totalCost/x.goodQty:0)}</td><td><button class="secondary" onclick="deleteRecord('production','${x.id}')">Delete</button></td></tr>`).join(''));
+}
+function updateProductionSelects(){
+ const catalog=[
+  {name:'6 inch Fly Ash Bricks',category:'Bricks',size:'6 inch',unit:'Nos',finishedProduct:true},
+  {name:'8 inch Fly Ash Bricks',category:'Bricks',size:'8 inch',unit:'Nos',finishedProduct:true},
+  {name:'M-Sand',category:'M-Sand',size:'Standard',unit:'Load'},
+  {name:'P-Sand',category:'P-Sand',size:'Standard',unit:'Load'},
+  {name:'White P-Sand',category:'White P-Sand',size:'White',unit:'Load'},
+  {name:'40mm Aggregate',category:'Aggregate',size:'40mm',unit:'Load'},
+  {name:'30mm Aggregate',category:'Aggregate',size:'30mm',unit:'Load'},
+  {name:'20mm Aggregate',category:'Aggregate',size:'20mm',unit:'Load'}
+ ];
+ for(const item of catalog) if(!db.materials.some(m=>m.name.toLowerCase()===item.name.toLowerCase())) db.materials.push({id:id(),...item,opening:0,inward:0,outward:0,damage:0,rate:0,low:0});
+ const opts=db.materials.map(m=>`<option value="${m.id}">${esc(m.name)} (${esc(m.unit)})</option>`).join('');
+ $('#saleMaterial').innerHTML=opts; $('#purchaseMaterial').innerHTML=opts;
+ const products=db.materials.filter(m=>m.finishedProduct||m.category==='Bricks');
+ $('#productionProduct').innerHTML=products.map(m=>`<option value="${m.id}">${esc(m.name)}</option>`).join('');
+ $('#productionRaw').innerHTML=db.materials.filter(m=>!m.finishedProduct&&m.category!=='Bricks').map(m=>`<option value="${m.id}">${esc(m.name)} (${esc(m.unit)}) — available ${stockFor(m)}</option>`).join('');
+ $('#vehicleOptions').innerHTML=(db.vehicles||[]).map(v=>`<option value="${esc(v)}"></option>`).join('');
+}
+function renderExpenses(){$('#expenseTable').innerHTML=table(['Date','Category','Description','Vehicle / person','Amount','Action'],db.expenses.slice().reverse().map(x=>`<tr><td>${x.date}</td><td>${esc(x.category)}</td><td>${esc(x.description)}</td><td>${esc(x.party)}</td><td>${money(x.amount)}</td><td><button class="secondary" onclick="deleteRecord('expenses','${x.id}')">Delete</button></td></tr>`).join(''))}
+function renderCollections(){const balances={};db.sales.forEach(s=>balances[s.customer]=(balances[s.customer]||0)+s.total-s.paid);db.collections.forEach(c=>balances[c.customer]=(balances[c.customer]||0)-c.amount);$('#collectionTable').innerHTML='<h4>Customer outstanding (estimated)</h4>'+table(['Customer','Balance'],Object.entries(balances).filter(x=>x[1]>0).map(([n,v])=>`<tr><td>${esc(n)}</td><td class="num">${money(v)}</td></tr>`).join(''))+'<h4>Receipts</h4>'+table(['Date','Customer','Bill','Mode','Amount','Action'],db.collections.slice().reverse().map(c=>`<tr><td>${c.date}</td><td>${esc(c.customer)}</td><td>${esc(c.billNo)}</td><td>${esc(c.mode)}</td><td>${money(c.amount)}</td><td><button class="secondary" onclick="deleteRecord('collections','${c.id}')">Delete</button></td></tr>`).join(''))}
+function renderReports(){const from=$('#reportFrom').value||'0000-01-01',to=$('#reportTo').value||'9999-12-31',inRange=x=>x.date>=from&&x.date<=to;const sales=db.sales.filter(inRange),purchases=db.purchases.filter(inRange),expenses=db.expenses.filter(inRange),collections=db.collections.filter(inRange);const st=sales.reduce((a,x)=>a+x.total,0),pt=purchases.reduce((a,x)=>a+x.total,0),et=expenses.reduce((a,x)=>a+x.amount,0),ct=collections.reduce((a,x)=>a+x.amount,0);
+$('#reportOutput').innerHTML=`<p class="muted small">Period: ${from} to ${to}</p><div class="grid g4">${[['Sales',st],['Purchases',pt],['Expenses',et],['Collections',ct]].map(x=>`<div class="card"><small>${x[0]}</small><h2>${money(x[1])}</h2></div>`).join('')}</div><h4>Period summary</h4><p class="between"><span>Sales less purchases and expenses (indicative)</span><b>${money(st-pt-et)}</b></p><p class="small muted">This is a simple management estimate, not statutory accounting or tax computation.</p>`;
+const dSales=db.sales.filter(s=>s.date===today).reduce((a,x)=>a+x.total,0),dPaid=db.sales.filter(s=>s.date===today).reduce((a,x)=>a+x.paid,0)+db.collections.filter(s=>s.date===today).reduce((a,x)=>a+x.amount,0),dExp=db.expenses.filter(s=>s.date===today).reduce((a,x)=>a+x.amount,0),dPur=db.purchases.filter(s=>s.date===today).reduce((a,x)=>a+x.paid,0);
+$('#closingOutput').innerHTML=`<p class="between"><span>Date</span><b>${today}</b></p><p class="between"><span>Sales</span><b>${money(dSales)}</b></p><p class="between"><span>Cash / bank received</span><b>${money(dPaid)}</b></p><p class="between"><span>Purchase payments</span><b>${money(dPur)}</b></p><p class="between"><span>Expenses</span><b>${money(dExp)}</b></p><hr><p class="between"><b>Net cash movement estimate</b><b>${money(dPaid-dPur-dExp)}</b></p>`}
+function renderMasters(){$('#profileForm').elements.namedItem('name').value=db.profile.name||'';$('#profileForm').elements.namedItem('phone').value=db.profile.phone||'';$('#profileForm').elements.namedItem('address').value=db.profile.address||'';$('#profileForm').elements.namedItem('gstin').value=db.profile.gstin||'';$('#vehicleList').innerHTML=db.vehicles.map((v,i)=>`<span class="pill">${esc(v)} <button style="padding:2px 5px;background:transparent;color:#be123c" onclick="removeVehicle(${i})">×</button></span>`).join('')}
+function renderAll(){updateProductionSelects();renderDashboard();renderProduction();renderStock();renderSales();renderDispatch();renderPurchases();renderExpenses();renderCollections();renderReports();renderMasters()}
+function deleteRecord(type,key){if(!canDelete()){toast('Only Admin can delete records');return}if(!confirm('Delete this record?'))return;db[type]=db[type].filter(x=>x.id!==key);save();toast('Record deleted')}
+window.deleteRecord=deleteRecord;
+function addMaterial(data){db.materials.push({id:id(),name:data.name,category:data.category||'Other',size:data.size||'',unit:data.unit,opening:num(data.qty),inward:0,outward:0,damage:0,rate:num(data.rate),low:num(data.low)});}
+$('#stockForm').addEventListener('submit',e=>{e.preventDefault();if(!canWrite())return;const f=formObj(e.target),m=db.materials.find(x=>x.name.toLowerCase()===f.name.trim().toLowerCase());if(f.action==='new'){if(m){toast('Material already exists');return}addMaterial(f)}else{if(!m){toast('Material not found. Create it first.');return}if(f.action==='in')m.inward+=num(f.qty);else m.opening=num(f.qty)}save();resetForm(e.target);toast('Stock saved')});
+$('#saleForm').addEventListener('submit',e=>{e.preventDefault();if(!canWrite())return;const f=formObj(e.target),m=db.materials.find(x=>x.id===f.material);if(!m){toast('Create a material first');return}const qty=num(f.qty),rate=num(f.rate),subtotal=qty*rate,transportCharge=num(f.transportCharge),gst=subtotal*num(f.gst)/100,total=subtotal+transportCharge+gst,paid=Math.min(total,num(f.paid));if(qty>stockFor(m)){toast('Insufficient stock. Available: '+stockFor(m)+' '+m.unit);return}m.outward+=qty;const bill={id:id(),billNo:'SK-'+today.replaceAll('-','')+'-'+String(db.sales.length+1).padStart(3,'0'),...f,qty,rate,gst:num(f.gst),subtotal,transportCharge,total,paid,unit:m.unit,materialName:m.name,dispatchDate:f.dispatchDate||f.date};db.sales.push(bill);save();resetForm(e.target);toast('Bill saved: '+bill.billNo);showInvoice(bill.id)});
+
+$('#productionForm').addEventListener('submit',e=>{
+ e.preventDefault();if(!canWrite())return;
+ const f=formObj(e.target),product=db.materials.find(x=>x.id===f.product),raw=db.materials.find(x=>x.id===f.rawMaterial);
+ if(!product||!raw){toast('Select a finished brick type and a raw material');return}
+ const good=num(f.goodQty),reject=num(f.rejectQty),rawQty=num(f.rawQty);
+ if(good+reject<=0){toast('Enter good or rejected production quantity');return}
+ if(rawQty<=0){toast('Enter raw material consumption');return}
+ if(rawQty>stockFor(raw)){toast('Insufficient raw material stock. Available: '+stockFor(raw)+' '+raw.unit);return}
+ raw.outward+=rawQty;product.inward+=good;
+ const totalCost=rawQty*num(f.rawRate)+num(f.labourCost)+num(f.otherCost);
+ db.production.push({id:id(),...f,goodQty:good,rejectQty:reject,rawQty,totalCost,productName:product.name,rawName:raw.name,rawUnit:raw.unit});
+ save();resetForm(e.target);toast('Production saved. Finished stock updated.');
+});
+$('#purchaseForm').addEventListener('submit',e=>{e.preventDefault();if(!canWrite())return;const f=formObj(e.target),m=db.materials.find(x=>x.id===f.material);if(!m){toast('Create a material first');return}const qty=num(f.qty),total=qty*num(f.rate);m.inward+=qty;db.purchases.push({id:id(),...f,qty,total,paid:Math.min(total,num(f.paid)),unit:m.unit,materialName:m.name});save();resetForm(e.target);toast('Purchase saved')});
+$('#expenseForm').addEventListener('submit',e=>{e.preventDefault();if(!canWrite())return;const f=formObj(e.target);db.expenses.push({id:id(),...f,amount:num(f.amount)});save();resetForm(e.target);toast('Expense saved')});
+$('#collectionForm').addEventListener('submit',e=>{e.preventDefault();if(!canWrite())return;const f=formObj(e.target);db.collections.push({id:id(),...f,amount:num(f.amount)});save();resetForm(e.target);toast('Collection saved')});
+$('#profileForm').addEventListener('submit',e=>{e.preventDefault();db.profile=formObj(e.target);save();toast('Profile saved')});
+$('#salesSearch').addEventListener('input',renderSales);
+$('#role').value=role;$('#role').addEventListener('change',applyRole);
+function showInvoice(key){const s=db.sales.find(x=>x.id===key);if(!s)return;const p=db.profile;$('#invoiceBody').innerHTML=`<div id="invoicePrint"><div style="text-align:center;border-bottom:2px solid #111;padding-bottom:12px"><h2>${esc(p.name||'SK BRICKS')}</h2><p>${esc(p.address||'')}${p.phone?' • '+esc(p.phone):''}</p>${p.gstin?'<p>GSTIN: '+esc(p.gstin)+'</p>':''}<h3>TAX / DISPATCH INVOICE</h3></div><p><b>Invoice:</b> ${esc(s.billNo)} <span style="float:right"><b>Date:</b> ${s.date}</span></p><p><b>Customer:</b> ${esc(s.customer)} ${s.phone?' • '+esc(s.phone):''}<br><b>Delivery address:</b> ${esc(s.customerAddress||'-')}<br><b>Customer GSTIN:</b> ${esc(s.customerGstin||'-')}</p><p><b>Vehicle:</b> ${esc(s.vehicle||'-')} (${esc(s.vehicleType||'-')}) &nbsp; <b>Driver:</b> ${esc(s.driver||'-')}<br><b>Driver phone:</b> ${esc(s.driverPhone||'-')} &nbsp; <b>Licence:</b> ${esc(s.driverLicence||'-')}<br><b>Dispatch date:</b> ${esc(s.dispatchDate||s.date)} &nbsp; <b>Destination:</b> ${esc(s.destination||s.customerAddress||'-')}</p>${table(['Description','Qty','Rate','Amount'],`<tr><td>${esc(s.materialName)}</td><td>${s.qty} ${esc(s.unit)}</td><td>${money(s.rate)}</td><td>${money(s.subtotal)}</td></tr>`)}<p class="right">Goods subtotal: ${money(s.subtotal)}<br>Transport / loading: ${money(s.transportCharge||0)}<br>GST: ${money(s.gst?s.subtotal*s.gst/100:0)}<br><b>Grand total: ${money(s.total)}</b><br>Received: ${money(s.paid)}<br>Balance: ${money(s.total-s.paid)}</p><p>Payment mode: ${esc(s.mode||'')}</p><p style="margin-top:40px">Customer signature __________________ &nbsp; Authorized signatory __________________</p></div>`;$('#invoiceModal').classList.remove('hidden');window.currentInvoice=key}
+function closeInvoice(){$('#invoiceModal').classList.add('hidden')}window.closeInvoice=closeInvoice;window.showInvoice=showInvoice;
+function printInvoice(){const body=$('#invoicePrint').innerHTML,w=window.open('','_blank');if(!w){toast('Allow pop-ups to print');return}w.document.write(`<html><head><title>Invoice</title><style>body{font:14px Arial;padding:25px}table{width:100%;border-collapse:collapse}td,th{border-bottom:1px solid #ddd;padding:9px;text-align:left}.right{text-align:right}</style></head><body>${body}<script>window.print()<\/script></body></html>`);w.document.close()}window.printInvoice=printInvoice;
+function shareInvoice(){const s=db.sales.find(x=>x.id===window.currentInvoice);if(!s)return;const text=`${db.profile.name||'SK BRICKS'}\\nInvoice: ${s.billNo}\\nDate: ${s.date}\\nCustomer: ${s.customer}\\n${s.materialName}: ${s.qty} ${s.unit}\\nTotal: ${money(s.total)}\\nPaid: ${money(s.paid)}\\nBalance: ${money(s.total-s.paid)}`;window.open('https://wa.me/?text='+encodeURIComponent(text),'_blank')}window.shareInvoice=shareInvoice;
+function exportBackup(){const blob=new Blob([JSON.stringify(db,null,2)],{type:'application/json'}),a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='SK-BRICKS-backup-'+today+'.json';a.click();URL.revokeObjectURL(a.href)}window.exportBackup=exportBackup;
+$('#restoreFile').addEventListener('change',async e=>{const file=e.target.files[0];if(!file)return;try{const x=JSON.parse(await file.text());if(!x||!Array.isArray(x.sales)||!Array.isArray(x.materials))throw Error();if(!confirm('Replace current local records with this backup?'))return;db={...blank(),...x};if(!Array.isArray(db.production))db.production=[];save();toast('Backup restored')}catch{toast('Invalid backup file')}e.target.value=''});
+function clearData(){if(!canDelete()){toast('Only Admin can clear data');return}if(!confirm('Permanently clear all local ERP records? Download a backup first.'))return;db=blank();save();toast('Local data cleared')}window.clearData=clearData;
+function addVehicle(){const v=$('#newVehicle').value.trim().toUpperCase();if(!v)return;if(!db.vehicles.includes(v))db.vehicles.push(v);$('#newVehicle').value='';save()}window.addVehicle=addVehicle;function removeVehicle(i){if(!canDelete())return;db.vehicles.splice(i,1);save()}window.removeVehicle=removeVehicle;
+$('#reportFrom').value=today.slice(0,8)+'01';$('#reportTo').value=today;
+$('#today').textContent=new Date().toLocaleDateString('en-IN',{weekday:'long',year:'numeric',month:'long',day:'numeric'});
+$('#saleForm').date.value=today;$('#saleForm').dispatchDate.value=today;$('#productionForm').date.value=today;$('#purchaseForm').date.value=today;$('#expenseForm').date.value=today;$('#collectionForm').date.value=today;
+initNav();renderAll();applyRole();
+
+// Cloud sync: explicit sign-in; Firestore document stores the shared ERP state.
+// Conflict policy: newest updatedAt wins. Use one active editor at a time for best results.
+function getCloudConfig(){try{return JSON.parse(localStorage.getItem('sk_cloud_config')||'{}')}catch{return {}}}
+function saveCloudConfig(){const f=formObj($('#cloudForm'));delete f.password;localStorage.setItem('sk_cloud_config',JSON.stringify(f));toast('Cloud config saved. Password is not stored.')}window.saveCloudConfig=saveCloudConfig;
+async function cloudLogin(){const c=getCloudConfig();const password=$('#cloudForm').elements.namedItem('password').value;if(!c.apiKey||!c.projectId||!c.appId||!c.email||!password||!c.companyId){toast('Complete Firebase config, company ID and login');return}try{cloudApp=initializeApp({apiKey:c.apiKey,authDomain:c.authDomain,projectId:c.projectId,appId:c.appId},'skbricks-'+c.projectId);auth=getAuth(cloudApp);firestore=getFirestore(cloudApp);await signInWithEmailAndPassword(auth,c.email,password);const ref=doc(firestore,'companies',c.companyId,'state','main');const snap=await getDoc(ref);if(snap.exists()){const remote=snap.data().payload;if((remote.updatedAt||0)>(db.updatedAt||0)){db={...blank(),...remote};localStorage.setItem('sk_bricks_db',JSON.stringify(db));renderAll();toast('Latest cloud data downloaded')}}else{await setDoc(ref,{payload:db,updatedAt:db.updatedAt||Date.now()})}if(unsub)unsub();unsub=onSnapshot(ref,s=>{if(cloudBusy||!s.exists())return;const remote=s.data().payload;if((remote.updatedAt||0)>(db.updatedAt||0)){db={...blank(),...remote};localStorage.setItem('sk_bricks_db',JSON.stringify(db));renderAll();toast('Cloud update received')}});$('#cloudStatus').textContent='Connected • '+c.companyId;$('#sideSync').textContent='Cloud connected';toast('Cloud sync connected')}catch(err){console.error(err);toast('Cloud sign-in failed: '+(err.code||err.message))}}window.cloudLogin=cloudLogin;
+async function cloudLogout(){if(unsub)unsub();unsub=null;if(auth)await signOut(auth);auth=null;firestore=null;$('#cloudStatus').textContent='Signed out';$('#sideSync').textContent='Cloud not connected';toast('Signed out')}window.cloudLogout=cloudLogout;
+let cloudTimer;function queueCloudSave(){if(!auth||!firestore)return;clearTimeout(cloudTimer);cloudTimer=setTimeout(async()=>{const c=getCloudConfig();try{cloudBusy=true;await setDoc(doc(firestore,'companies',c.companyId,'state','main'),{payload:db,updatedAt:db.updatedAt});$('#cloudStatus').textContent='Synced • '+new Date().toLocaleTimeString();$('#sideSync').textContent='Cloud synced'}catch(e){console.error(e);$('#cloudStatus').textContent='Sync error — local data safe'}finally{cloudBusy=false}},900)}
+window.addEventListener('online',()=>{if(auth&&firestore){queueCloudSave();toast('Internet restored — syncing local changes')}});
+const c=getCloudConfig();if(c.apiKey){for(const k of ['apiKey','authDomain','projectId','appId','companyId','email'])if($('#cloudForm').elements[k])$('#cloudForm').elements[k].value=c[k]||''}
+</script>
+</body></html>
